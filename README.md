@@ -1,6 +1,6 @@
 Binary Search Cheatsheet:
 ```mermaid
-graph TD
+graph LR
     Start(["What flavor Binary Search?"]) --> Q1{"Am I looking for a<br>SPECIFIC, EXACT value?"}
 
     Q1 -- Yes --> Exact["<b>Exact Match Template</b><br>Standard Binary Search<br><br>Loop: <code>while (l &lt;= r)</code><br>Mid: <code>m = l + (r - l) / 2</code><br><br>If <code>arr[m] == target</code> → <code>return m</code><br>If <code>arr[m] &lt; target</code> → <code>l = m + 1</code><br>If <code>arr[m] &gt; target</code> → <code>r = m - 1</code><br><br>Return <code>-1</code> if not found"]
